@@ -6,15 +6,15 @@
   <br>
   <br>
 
-<img alt="Dynamic JSON Badge" src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.antiraidbot.ru%2Fservers&query=servers&label=%D0%A1%D0%B5%D1%80%D0%B2%D0%B5%D1%80%D0%BE%D0%B2&color=%23FF0033&link=https%3A%2F%2Fantiraidbot.ru%2Fstatus%2F">
+<img alt="Dynamic JSON Badge" src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.antiraidbot.com%2Fservers&query=servers&label=%D0%A1%D0%B5%D1%80%D0%B2%D0%B5%D1%80%D0%BE%D0%B2&color=%23FF0033&link=https%3A%2F%2Fantiraidbot.ru%2Fstatus%2F">
 
-<img alt="Dynamic JSON Badge" src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.antiraidbot.ru%2Fstatus&query=status&style=for-the-badge&label=%D0%91%D0%BE%D1%82&color=%2300FF00">
+<img alt="Dynamic JSON Badge" src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.antiraidbot.com%2Fstatus&query=status&style=for-the-badge&label=%D0%91%D0%BE%D1%82&color=%2300FF00">
 
 
 
 <img alt="Discord" src="https://img.shields.io/discord/1279433611094786078?style=for-the-badge&label=Discord&color=%231E90FF&link=https%3A%2F%2Fdiscord.com%2Finvite%2Ft6d8u8JBuy">
 
-<img alt="Dynamic JSON Badge" src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.antiraidbot.ru%2Fversion&query=version&prefix=V%20&style=flat-square&label=%D0%92%D0%B5%D1%80%D1%81%D0%B8%D1%8F&color=%23FF69B4">
+<img alt="Dynamic JSON Badge" src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.antiraidbot.com%2Fversion&query=version&prefix=V%20&style=flat-square&label=%D0%92%D0%B5%D1%80%D1%81%D0%B8%D1%8F&color=%23FF69B4">
 
 
 
