@@ -1,159 +1,153 @@
-
 <div align="center">
   <img src="https://i.imgur.com/wc2tMas.gif" align="center">
   <br>
-  <strong><i>Защита твоего сервера!</i></strong>
+  <strong><i>Protect your server!</i></strong>
   <br>
   <br>
 
-<img alt="Dynamic JSON Badge" src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.antiraidbot.com%2Fservers&query=servers&label=%D0%A1%D0%B5%D1%80%D0%B2%D0%B5%D1%80%D0%BE%D0%B2&color=%23FF0033&link=https%3A%2F%2Fantiraidbot.ru%2Fstatus%2F">
+<img alt="Dynamic JSON Badge" src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.antiraidbot.com%2Fservers&query=servers&label=Servers&color=%23FF0033&link=https%3A%2F%2Fantiraidbot.ru%2Fstatus%2F">
 
-<img alt="Dynamic JSON Badge" src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.antiraidbot.com%2Fstatus&query=status&style=for-the-badge&label=%D0%91%D0%BE%D1%82&color=%2300FF00">
-
-
+<img alt="Dynamic JSON Badge" src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.antiraidbot.com%2Fstatus&query=status&style=for-the-badge&label=Bot&color=%2300FF00">
 
 <img alt="Discord" src="https://img.shields.io/discord/1279433611094786078?style=for-the-badge&label=Discord&color=%231E90FF&link=https%3A%2F%2Fdiscord.com%2Finvite%2Ft6d8u8JBuy">
 
-<img alt="Dynamic JSON Badge" src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.antiraidbot.com%2Fversion&query=version&prefix=V%20&style=flat-square&label=%D0%92%D0%B5%D1%80%D1%81%D0%B8%D1%8F&color=%23FF69B4">
+<img alt="Dynamic JSON Badge" src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.antiraidbot.com%2Fversion&query=version&prefix=V%20&style=flat-square&label=Version&color=%23FF69B4">
 
+**AntiRaidBot** is a Discord bot designed to protect servers from raids, crashes, power abuse, and mass malicious actions. It helps server owners quickly respond to threats, restrict dangerous roles, monitor admin actions, and keep server security at their fingertips.
 
+[Add AntiRaidBot to your server](https://discord.com/oauth2/authorize?client_id=1515174890435776574&scope=bot+applications.commands&permissions=8)
 
+## Why AntiRaidBot
 
-**AntiRaidBot** - Discord-бот для защиты серверов от рейдов, крашей, злоупотребления правами и массовых вредоносных действий. Он помогает владельцам серверов быстро реагировать на угрозы, ограничивать опасные роли, контролировать действия администрации и держать безопасность сервера под рукой.
+AntiRaidBot is built for servers where response speed and clear security management are crucial. The bot combines automatic protection, manual emergency commands, global bans, and convenient configuration panels via slash commands and interactive Discord components.
 
-[Добавить AntiRaidBot на сервер](https://discord.com/oauth2/authorize?client_id=1515174890435776574&scope=bot+applications.commands&permissions=8)
+Key advantages:
 
-## Почему AntiRaidBot
+- Protection against mass creation and deletion of roles, channels, and other dangerous actions.
+- Trusted user system to avoid interfering with verified administration.
+- Action limits to reduce the risk of an internal server crash.
+- Emergency commands for rapid response during a raid.
+- Global ban network across linked servers.
+- Convenient Discord v2 components instead of cluttered text menus.
+- Premium features for servers needing enhanced protection and customization.
 
-AntiRaidBot создан для серверов, где важны скорость реакции и понятное управление защитой. Бот объединяет автоматическую защиту, ручные emergency-команды, глобальные блокировки и удобные панели настройки через slash-команды и интерактивные компоненты Discord.
+## Main Features
 
-Основные преимущества:
+### Anti-Raid Protection
 
-- Защита от массового создания и удаления ролей, каналов и других опасных действий.
-- Система доверенных пользователей, чтобы не мешать проверенной администрации.
-- Лимиты действий для снижения риска краша сервера изнутри.
-- Экстренные команды для быстрого реагирования во время рейда.
-- Глобальная сеть банов между связанными серверами.
-- Удобные v2-компоненты Discord вместо перегруженных текстовых меню.
-- Премиум-функции для серверов, которым нужна усиленная защита и кастомизация.
+AntiRaidBot monitors suspicious activity and helps stop users who mass create or delete roles and channels. Server owners can configure action limits and trusted user lists.
 
-## Основные функции
+Commands:
 
-### Антирейд-защита
+- `/settings` - main security configuration panel.
+- `/limits` - configure daily action limits.
+- `/trusted` - manage trusted users.
+- `/status` - current server protection status.
+- `/raid` - quickly enable or disable protection mode.
 
-AntiRaidBot отслеживает подозрительную активность и помогает остановить пользователей, которые массово создают или удаляют роли и каналы. Владелец сервера может настроить лимиты действий и список доверенных лиц.
+### Role Protection
 
-Команды:
+The bot helps control the assignment of dangerous roles and restrict access to critical commands.
 
-- `/settings` - главная панель настройки защиты.
-- `/limits` - настройка суточных лимитов действий.
-- `/trusted` - управление доверенными пользователями.
-- `/status` - текущий статус защиты сервера.
-- `/raid` - быстро включить или выключить режим защиты.
+Commands:
 
-### Защита ролей
+- `/role_blacklist` - list of roles that cannot be assigned.
+- `/aban_menu` - roles allowed to use `/aban`.
+- `/gban_menu` - roles allowed to use `/gban`.
+- `/creact_menu` - roles allowed to use protective actions.
 
-Бот помогает контролировать выдачу опасных ролей и ограничивать доступ к критическим командам.
+### Emergency Command `/aban`
 
-Команды:
+`/aban` is a command for quickly neutralizing a violator. It strips all roles from the target and also removes roles from the admin who used it to reduce the risk of abuse.
 
-- `/role_blacklist` - список ролей, которые нельзя выдавать.
-- `/aban_menu` - роли, которым разрешено использовать `/aban`.
-- `/gban_menu` - роли, которым разрешено использовать `/gban`.
-- `/creact_menu` - роли, которым разрешено использовать защитные действия.
+Commands:
 
-### Экстренная команда `/aban`
+- `/aban @user` - strip all roles from the violator.
+- `/aban_menu` - configure roles that have access to the command.
 
-`/aban` - команда для быстрой нейтрализации нарушителя. Она снимает все роли с цели, а также снимает роли с администратора, который использовал команду, чтобы снизить риск злоупотребления.
+### Global Bans
 
-Команды:
+AntiRaidBot supports a linked network of servers. If you have multiple Discord servers, you can link them and apply bans across the entire network.
 
-- `/aban @user` - снять все роли с нарушителя.
-- `/aban_menu` - настроить роли, которым доступна команда.
+Commands:
 
-### Глобальные баны
-
-AntiRaidBot поддерживает связанную сеть серверов. Если у вас несколько Discord-серверов, вы можете объединить их и применять блокировки сразу по всей сети.
-
-Команды:
-
-- `/gsync` - подключить сервер к глобальной сети.
-- `/gban @user` - забанить пользователя на связанных серверах.
-- `/gunban @user` - снять глобальный бан.
-- `/grole_copy` - скопировать роль на связанные серверы.
+- `/gsync` - connect the server to the global network.
+- `/gban @user` - ban a user across linked servers.
+- `/gunban @user` - remove a global ban.
+- `/grole_copy` - copy a role to linked servers.
 
 ### Freeze Mode
 
-Премиум-режим полной заморозки сервера. Он помогает остановить рейд в моменте: блокирует создание и удаление каналов, ролей, вебхуков и добавление новых ботов сторонними лицами.
+Premium mode for completely freezing the server. It helps stop a raid instantly: blocks the creation and deletion of channels, roles, webhooks, and the addition of new third-party bots.
 
-Команда:
+Command:
 
-- `/freeze_mode` - включить или выключить режим заморозки.
+- `/freeze_mode` - enable or disable freeze mode.
 
-### Проверка новых ботов
+### New Bot Verification
 
-Бот может помогать отслеживать добавление сторонних ботов и реагировать на подозрительные действия.
+The bot can help track the addition of third-party bots and respond to suspicious actions.
 
-Команда:
+Command:
 
-- `/bot_verify` - настройка проверки новых ботов.
+- `/bot_verify` - configure new bot verification.
 
-### Массовые инструменты модерации
+### Mass Moderation Tools
 
-Для владельцев серверов доступны команды для обслуживания сервера и восстановления порядка.
+Server maintenance and order restoration commands are available to server owners.
 
-Команды:
+Commands:
 
-- `/role_clear` - удалить выбранную роль у всех участников.
-- `/amnesty` - разбанить всех пользователей на сервере.
-- `/permcopy` - скопировать права одного канала в другой.
+- `/role_clear` - remove a selected role from all members.
+- `/amnesty` - unban all users on the server.
+- `/permcopy` - copy permissions from one channel to another.
 
-### Профиль и информация
+### Profile & Information
 
-AntiRaidBot также содержит удобные информационные команды для пользователей и владельцев серверов.
+AntiRaidBot also includes convenient informational commands for users and server owners.
 
-Команды:
+Commands:
 
-- `/help` - интерактивная справка по боту.
-- `/ping` - проверить задержку и состояние бота.
-- `/profile` - профиль пользователя.
-- `/invite` - ссылка для добавления бота.
+- `/help` - interactive bot help.
+- `/ping` - check bot latency and status.
+- `/profile` - user profile.
+- `/invite` - bot invite link.
 
-## Премиум-возможности
+## Premium Features
 
-Премиум открывает расширенные функции для серверов, которым нужна более сильная защита:
+Premium unlocks advanced features for servers that need stronger protection:
 
-- `/freeze_mode` - полная заморозка сервера во время атаки.
-- `/custom` - кастомная аватарка и баннер AntiRaidBot на вашем сервере.
-- Увеличенные лимиты списков ролей: до 10 ролей вместо стандартных 5.
-- Визуальный премиум-статус в профиле.
+- `/freeze_mode` - complete server freeze during an attack.
+- `/custom` - custom avatar and banner for AntiRaidBot on your server.
+- Increased role list limits: up to 10 roles instead of the standard 5.
+- Visual premium status in the profile.
 
-## Для кого этот бот
+## Who is this bot for
 
-AntiRaidBot подойдёт:
+AntiRaidBot is perfect for:
 
-- крупным Discord-серверам;
-- игровым сообществам;
-- проектам с активной администрацией;
-- серверам, где важно быстро реагировать на рейды;
-- владельцам нескольких серверов, которым нужна единая сеть глобальных банов.
+- Large Discord servers;
+- Gaming communities;
+- Projects with active administration;
+- Servers where rapid response to raids is critical;
+- Owners of multiple servers needing a unified global ban network.
 
-## Быстрый старт
+## Quick Start
 
-1. Добавьте бота на сервер: [пригласить AntiRaidBot](https://discord.com/oauth2/authorize?client_id=1515174890435776574&scope=bot+applications.commands&permissions=8).
-2. Выполните `/settings`, чтобы открыть панель защиты.
-3. Настройте `/limits` и `/trusted`.
-4. Добавьте опасные роли в `/role_blacklist`.
-5. Настройте доступ к `/aban` и `/gban` через меню ролей.
-6. Для нескольких серверов используйте `/gsync`.
+1. Add the bot to your server: [invite AntiRaidBot](https://discord.com/oauth2/authorize?client_id=1515174890435776574&scope=bot+applications.commands&permissions=8).
+2. Run `/settings` to open the protection panel.
+3. Configure `/limits` and `/trusted`.
+4. Add dangerous roles to `/role_blacklist`.
+5. Configure access to `/aban` and `/gban` via role menus.
+6. Use `/gsync` for multiple servers.
 
-## Ссылка приглашения
+## Invite Link
 
-Добавить AntiRaidBot:
+Add AntiRaidBot:
 
 https://discord.com/oauth2/authorize?client_id=1515174890435776574&scope=bot+applications.commands&permissions=8
 
-## Стек
+## Tech Stack
 
 - Python
 - GO
@@ -163,6 +157,6 @@ https://discord.com/oauth2/authorize?client_id=1515174890435776574&scope=bot+app
 - Docker
 - Dokploy
 
-## Лицензия и использование
+## License and Usage
 
-Проект развивается как бот для защиты Discord-серверов. Код закрыт для обеспечения безопасности, так как код могут использовать для краша серверов.
+The project is developed as a bot for protecting Discord servers. The code is closed-source to ensure security, as the source code could otherwise be used to crash servers.
