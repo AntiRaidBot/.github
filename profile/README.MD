@@ -13,6 +13,9 @@
 
 <img alt="Dynamic JSON Badge" src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.antiraidbot.com%2Fversion&query=version&prefix=V%20&style=flat-square&label=Version&color=%23FF69B4">
 
+
+
+
 [![GitWalls · AntiRaidBot](https://gitwalls.com/s/profile/AntiRaidBot.png)](https://gitwalls.com/AntiRaidBot)
 
 **AntiRaidBot** is a Discord bot designed to protect servers from raids, crashes, power abuse, and mass malicious actions. It helps server owners quickly respond to threats, restrict dangerous roles, monitor admin actions, and keep server security at their fingertips.
